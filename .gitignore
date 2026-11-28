@@ -27,3 +27,4 @@ public/pins/
 *.njsproj
 *.sln
 *.sw?
+.ua/
