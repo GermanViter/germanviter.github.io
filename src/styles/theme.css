@@ -234,7 +234,8 @@
   --line-strong: var(--surface1);
   --fg: var(--text);
   --fg-soft: var(--subtext0);
-  --fg-dim: var(--overlay1);
+  /* overlay1 alone falls under 4.5:1 on Frappé, Gruvbox and Tokyo Night. */
+  --fg-dim: color-mix(in srgb, var(--overlay2) 75%, var(--subtext0));
   --accent: var(--mauve);
   --accent-alt: var(--blue);
   --on-accent: var(--crust);
@@ -255,7 +256,7 @@
 :root[data-theme='latte'],
 :root[data-theme='gruvbox-light'] {
   --fg-soft: var(--subtext1);
-  --fg-dim: var(--subtext0);
+  --fg-dim: color-mix(in srgb, var(--subtext0) 50%, var(--subtext1));
   --on-accent: var(--base);
   --px-light: #ffffff;
   --px-dark: var(--text);

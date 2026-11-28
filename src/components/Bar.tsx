@@ -26,7 +26,7 @@ function Clock() {
 
   return (
     <time className="bar__clock" dateTime={now.toISOString()} title="Local time in Montréal">
-      {clockFormat.format(now).replace(',', '')} <span className="bar__clock-zone">Montréal</span>
+      {clockFormat.format(now).replace(',', '')} Montréal
     </time>
   )
 }

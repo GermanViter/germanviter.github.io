@@ -92,10 +92,6 @@
   white-space: nowrap;
 }
 
-.bar__clock-zone {
-  color: var(--overlay0);
-}
-
 .bar__tray {
   display: flex;
   align-items: center;
