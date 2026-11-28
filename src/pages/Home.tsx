@@ -39,10 +39,12 @@ function Tagline() {
 function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
-      <a className="hero__pill" href={`mailto:${profile.email}`}>
-        <span className="dot hero__pill-dot" aria-hidden="true" />
-        Open to a {profile.seeking}
-        <span aria-hidden="true">→</span>
+      <a className="hero__status" href={`mailto:${profile.email}`}>
+        <span className="dot hero__status-dot" aria-hidden="true" />
+        <span className="hero__status-text">Open to a {profile.seeking}</span>
+        <span className="hero__status-arrow" aria-hidden="true">
+          →
+        </span>
       </a>
 
       <h1 className="hero__title" id="hero-title">

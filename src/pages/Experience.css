@@ -91,10 +91,6 @@
   color: var(--accent);
 }
 
-.next__state .dot {
-  animation: blink 1.6s steps(1, end) infinite;
-}
-
 .next__body {
   padding: 24px;
 }

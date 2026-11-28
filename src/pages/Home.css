@@ -8,28 +8,40 @@
   text-align: center;
 }
 
-.hero__pill {
+.hero__status {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 5px 14px;
-  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg));
-  color: var(--accent);
+  gap: 8px;
+  min-height: 32px;
+  color: var(--fg-soft);
   font-size: 13px;
-  transition:
-    background-color 0.15s ease-out,
-    border-color 0.15s ease-out;
 }
 
-.hero__pill:hover {
-  border-color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 16%, var(--bg));
-}
-
-.hero__pill-dot {
+.hero__status-dot {
   color: var(--green);
-  animation: blink 2.4s steps(1, end) infinite;
+}
+
+.hero__status-text {
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 4px;
+  transition:
+    color 0.15s ease-out,
+    text-decoration-color 0.15s ease-out;
+}
+
+.hero__status:hover .hero__status-text {
+  color: var(--fg);
+  text-decoration-color: var(--line-strong);
+}
+
+.hero__status-arrow {
+  color: var(--accent);
+  transition: transform 0.15s ease-out;
+}
+
+.hero__status:hover .hero__status-arrow {
+  transform: translateX(3px);
 }
 
 .hero__title {
