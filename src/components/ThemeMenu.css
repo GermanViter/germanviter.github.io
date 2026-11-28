@@ -42,9 +42,9 @@
   top: calc(100% + 8px);
   right: 0;
   z-index: 30;
-  width: 220px;
-  padding: 6px;
-  border: 1px solid var(--accent);
+  width: 224px;
+  padding: 4px;
+  border: 1px solid var(--line-strong);
   background: var(--bg);
   box-shadow: 6px 6px 0 color-mix(in srgb, var(--bg-sunken) 70%, transparent);
 }

@@ -223,7 +223,6 @@ export interface DotfilesNode {
   name: string
   role: string
   note: string
-  hue: string
 }
 
 /** combined_dots is a git submodule of the three system repos. */
@@ -232,26 +231,22 @@ export const dotfiles: { core: DotfilesNode; systems: DotfilesNode[] } = {
     name: 'combined_dots',
     role: 'shared core',
     note: 'Neovim, Kitty, Zsh, Starship and Fastfetch configs common to every machine, plus the setup scripts. Pulled into each repo below as a git submodule.',
-    hue: 'mauve',
   },
   systems: [
     {
       name: 'linux_dots',
       role: 'Arch and CachyOS',
       note: 'Hyprland with the Caelestia shell, tmux and the rest of my Linux desktop.',
-      hue: 'blue',
     },
     {
       name: 'omarchy_dots',
       role: 'Omarchy',
       note: 'Hyprland keybindings, shell plugins and an installer built on the Omarchy CLI. Also pulls in init.lua.',
-      hue: 'green',
     },
     {
       name: 'macos_dots',
       role: 'macOS',
       note: 'AeroSpace, Ghostty, Yazi and a Brewfile, so a Mac feels like the others.',
-      hue: 'peach',
     },
   ],
 }

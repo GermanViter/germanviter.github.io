@@ -237,6 +237,9 @@
   /* overlay1 alone falls under 4.5:1 on Frappé, Gruvbox and Tokyo Night. */
   --fg-dim: color-mix(in srgb, var(--overlay2) 75%, var(--subtext0));
   --accent: var(--mauve);
+  /* A step toward the text color, so hovers stay in the accent's own hue. */
+  --accent-hover: color-mix(in srgb, var(--accent) 82%, var(--fg));
+  /* Directories and repo names, the way ls and tree color them: one color for all. */
   --accent-alt: var(--blue);
   --on-accent: var(--crust);
 

@@ -19,12 +19,17 @@
 }
 
 .social:hover {
-  border-color: var(--hue);
-  background: color-mix(in srgb, var(--hue) 7%, var(--bg));
+  border-color: var(--accent);
+  background: var(--bg-raised);
 }
 
 .social__icon {
-  color: var(--hue);
+  color: var(--fg-soft);
+  transition: color 0.15s ease-out;
+}
+
+.social:hover .social__icon {
+  color: var(--accent);
 }
 
 .social__text {
@@ -56,7 +61,7 @@
 }
 
 .social:hover .social__arrow {
-  color: var(--hue);
+  color: var(--accent);
   transform: translate(2px, -2px);
 }
 

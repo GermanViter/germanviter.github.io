@@ -91,7 +91,7 @@ pre {
 }
 
 :focus-visible {
-  outline: 2px solid var(--lavender);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
@@ -224,8 +224,8 @@ pre {
 }
 
 .btn--primary:hover {
-  border-color: var(--lavender);
-  background: var(--lavender);
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
   color: var(--on-accent);
 }
 

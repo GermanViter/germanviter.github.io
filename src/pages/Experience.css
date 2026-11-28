@@ -37,8 +37,7 @@
 }
 
 .job__company {
-  color: var(--accent);
-  font-weight: 600;
+  color: var(--fg-soft);
 }
 
 .job__duties {

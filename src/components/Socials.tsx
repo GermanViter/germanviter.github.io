@@ -10,12 +10,7 @@ export function Socials() {
         const external = !social.href.startsWith('mailto:')
         return (
           <li key={social.id}>
-            <a
-              className="social"
-              href={social.href}
-              style={{ '--hue': `var(--${social.hue})` } as React.CSSProperties}
-              {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}
-            >
+            <a className="social" href={social.href} {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}>
               <span className="social__icon">
                 <Sprite name={social.sprite} size={36} />
               </span>

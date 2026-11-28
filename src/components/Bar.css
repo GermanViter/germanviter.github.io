@@ -29,7 +29,7 @@
 }
 
 .bar__logo:hover {
-  color: var(--lavender);
+  color: var(--accent-hover);
 }
 
 .bar__nav {

@@ -239,7 +239,8 @@
 }
 
 .toolbox__row dt {
-  font-weight: 700;
+  color: var(--accent-alt);
+  font-weight: 500;
 }
 
 @media (max-width: 520px) {

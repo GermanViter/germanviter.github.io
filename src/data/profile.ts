@@ -20,8 +20,6 @@ export interface Social {
   handle: string
   href: string
   sprite: SpriteName
-  /** Catppuccin color name used for the icon. */
-  hue: string
 }
 
 export const socials: Social[] = [
@@ -31,7 +29,6 @@ export const socials: Social[] = [
     handle: '@GermanViter',
     href: 'https://github.com/GermanViter',
     sprite: 'github',
-    hue: 'mauve',
   },
   {
     id: 'linkedin',
@@ -39,7 +36,6 @@ export const socials: Social[] = [
     handle: 'German Viter',
     href: 'https://www.linkedin.com/in/german-viter-32b0b6388',
     sprite: 'linkedin',
-    hue: 'blue',
   },
   {
     id: 'instagram',
@@ -47,7 +43,6 @@ export const socials: Social[] = [
     handle: '@germanovitchh',
     href: 'https://www.instagram.com/germanovitchh',
     sprite: 'instagram',
-    hue: 'pink',
   },
   {
     id: 'gmail',
@@ -55,7 +50,6 @@ export const socials: Social[] = [
     handle: 'viter.german@gmail.com',
     href: 'mailto:viter.german@gmail.com',
     sprite: 'mail',
-    hue: 'peach',
   },
 ]
 
@@ -128,14 +122,13 @@ export const traits: Trait[] = [
 
 export interface ToolGroup {
   dir: string
-  hue: string
   items: string[]
 }
 
 export const toolbox: ToolGroup[] = [
-  { dir: 'languages', hue: 'mauve', items: ['Python', 'Java', 'JavaScript', 'Rust', 'Lua', 'Bash'] },
-  { dir: 'web', hue: 'blue', items: ['React', 'Vite', 'Node.js'] },
-  { dir: 'systems', hue: 'green', items: ['Linux', 'Docker', 'MySQL'] },
-  { dir: 'hardware', hue: 'peach', items: ['Arduino', 'Raspberry Pi', 'ESP32'] },
-  { dir: 'editors', hue: 'yellow', items: ['Neovim', 'IntelliJ', 'VS Code'] },
+  { dir: 'languages', items: ['Python', 'Java', 'JavaScript', 'Rust', 'Lua', 'Bash'] },
+  { dir: 'web', items: ['React', 'Vite', 'Node.js'] },
+  { dir: 'systems', items: ['Linux', 'Docker', 'MySQL'] },
+  { dir: 'hardware', items: ['Arduino', 'Raspberry Pi', 'ESP32'] },
+  { dir: 'editors', items: ['Neovim', 'IntelliJ', 'VS Code'] },
 ]

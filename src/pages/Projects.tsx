@@ -150,13 +150,7 @@ function DotfilesRepo({ node, child = false }: { node: DotfilesNode; child?: boo
   return (
     <li className="tree__node">
       {child && <span className="tree__branch" aria-hidden="true" />}
-      <a
-        className="tree__card"
-        href={repoUrl(node.name)}
-        target="_blank"
-        rel="noreferrer"
-        style={{ '--hue': `var(--${node.hue})` } as React.CSSProperties}
-      >
+      <a className="tree__card" href={repoUrl(node.name)} target="_blank" rel="noreferrer">
         <span className="tree__name">{node.name}/</span>
         <span className="tree__role">{node.role}</span>
         <span className="tree__note">{node.note}</span>

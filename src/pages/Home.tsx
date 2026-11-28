@@ -159,7 +159,7 @@ function Toolbox() {
       <dl className="toolbox window">
         {toolbox.map((group) => (
           <div className="toolbox__row" key={group.dir}>
-            <dt style={{ color: `var(--${group.hue})` }}>{group.dir}/</dt>
+            <dt>{group.dir}/</dt>
             <dd className="tags">
               {group.items.map((item) => (
                 <span className="tag" key={item}>

@@ -262,7 +262,6 @@
   min-width: 0;
   padding: 14px 18px;
   border: 1px solid var(--line-strong);
-  border-left: 3px solid var(--hue);
   background: var(--bg);
   transition:
     border-color 0.15s ease-out,
@@ -270,13 +269,13 @@
 }
 
 .tree__card:hover {
-  border-color: var(--hue);
-  background: color-mix(in srgb, var(--hue) 6%, var(--bg));
+  border-color: var(--accent);
+  background: var(--bg-raised);
 }
 
 .tree__name {
-  color: var(--hue);
-  font-weight: 700;
+  color: var(--accent-alt);
+  font-weight: 500;
 }
 
 .tree__role {
