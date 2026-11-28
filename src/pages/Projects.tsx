@@ -220,12 +220,14 @@ export function Projects() {
                 </span>
               </div>
               <div className="window__body">
-                <h3 className="pin__name">
-                  <a href={repoUrl(project.name)} target="_blank" rel="noreferrer">
-                    {project.name}
-                  </a>
-                </h3>
-                <p className="wip__context">{project.context}</p>
+                <div className="wip__head">
+                  <h3 className="pin__name">
+                    <a href={repoUrl(project.name)} target="_blank" rel="noreferrer">
+                      {project.name}
+                    </a>
+                  </h3>
+                  <p className="wip__context">{project.context}</p>
+                </div>
                 <p className="pin__description">{project.description}</p>
                 <ul className="tags">
                   {project.tags.map((tag) => (

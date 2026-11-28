@@ -9,22 +9,22 @@
 .footer__inner {
   display: grid;
   grid-template-columns: 1fr auto;
-  gap: 14px 24px;
+  gap: 16px 24px;
   align-items: center;
   max-width: calc(var(--page) + var(--gutter) * 2);
   margin: 0 auto;
-  padding: 28px var(--gutter) 36px;
+  padding: 32px var(--gutter) 40px;
 }
 
 .footer__keys {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 .footer__sep {
-  margin: 0 6px;
+  margin: 0 4px;
 }
 
 .footer__links {

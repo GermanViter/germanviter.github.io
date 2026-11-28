@@ -93,7 +93,7 @@
   align-items: center;
   gap: 16px;
   margin-top: auto;
-  padding-top: 14px;
+  padding-top: 16px;
   border-top: 1px solid var(--line);
   font-size: 12px;
 }
@@ -212,21 +212,21 @@
 
 .tree {
   display: grid;
-  gap: 10px;
+  gap: 8px;
 }
 
 .tree__node {
   display: flex;
   align-items: stretch;
-  gap: 14px;
+  gap: 12px;
 }
 
 /* The connector from the shared core down to each system repo. */
 .tree__branch {
   position: relative;
   flex-shrink: 0;
-  width: 30px;
-  margin-left: 18px;
+  width: 32px;
+  margin-left: 16px;
 }
 
 .tree__branch::before,
@@ -237,7 +237,7 @@
 }
 
 .tree__branch::before {
-  top: -10px;
+  top: -8px;
   bottom: 0;
   border-left: 1px solid var(--overlay0);
 }
@@ -256,10 +256,10 @@
   display: grid;
   grid-template-columns: 17ch 15ch minmax(0, 1fr);
   flex: 1;
-  gap: 2px 20px;
+  gap: 4px 20px;
   align-items: baseline;
   min-width: 0;
-  padding: 14px 18px;
+  padding: 16px 20px;
   border: 1px solid var(--line-strong);
   background: var(--bg);
   transition:
@@ -319,8 +319,12 @@
   color: var(--yellow);
 }
 
+.wip__head {
+  display: grid;
+  gap: 4px;
+}
+
 .wip__context {
-  margin-top: -8px;
   color: var(--fg-dim);
   font-size: 13px;
 }
@@ -338,8 +342,9 @@
   grid-template-columns: 9ch 12ch 17ch minmax(0, 1fr) auto;
   gap: 0 16px;
   align-items: baseline;
-  padding: 10px 18px;
+  padding: 12px 20px;
   font-size: 13px;
+  line-height: 20px;
   transition: background-color 0.15s ease-out;
 }
 
@@ -376,7 +381,7 @@
 @media (max-width: 860px) {
   .listing__row {
     grid-template-columns: 1fr auto;
-    gap: 2px 12px;
+    gap: 4px 12px;
     padding: 12px 16px;
   }
 

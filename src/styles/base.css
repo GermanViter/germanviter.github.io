@@ -112,7 +112,7 @@ pre {
   left: 16px;
   top: 8px;
   z-index: 100;
-  padding: 6px 12px;
+  padding: 8px 12px;
   background: var(--accent);
   color: var(--on-accent);
   font-weight: 500;
@@ -147,18 +147,18 @@ pre {
 }
 
 .section__head {
-  margin-bottom: 28px;
+  margin-bottom: 32px;
 }
 
 .section__title {
-  margin-top: 6px;
+  margin-top: 8px;
   font-size: clamp(22px, 3.2vw, 30px);
   letter-spacing: -0.01em;
 }
 
 .section__lead {
   max-width: 68ch;
-  margin-top: 10px;
+  margin-top: 12px;
   color: var(--fg-soft);
 }
 
@@ -191,9 +191,9 @@ pre {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 8px;
   min-height: 40px;
-  padding: 0 18px;
+  padding: 0 20px;
   border: 1px solid var(--line-strong);
   background: var(--bg);
   color: var(--fg);
@@ -255,8 +255,8 @@ pre {
 .window__bar {
   display: flex;
   align-items: center;
-  gap: 10px;
-  min-height: 34px;
+  gap: 8px;
+  min-height: 36px;
   padding: 0 12px;
   border-bottom: 1px solid var(--line-strong);
   background: var(--bg-raised);
@@ -286,15 +286,15 @@ pre {
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
 }
 
 .tag {
-  padding: 1px 8px;
+  padding: 0 8px;
   border: 1px solid var(--line-strong);
   color: var(--fg-soft);
   font-size: 12px;
-  line-height: 1.7;
+  line-height: 22px;
   white-space: nowrap;
 }
 
@@ -328,7 +328,7 @@ pre {
 kbd {
   display: inline-block;
   min-width: 1.9em;
-  padding: 0 5px;
+  padding: 0 4px;
   border: 1px solid var(--line-strong);
   background: var(--bg-raised);
   color: var(--fg-soft);
