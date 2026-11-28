@@ -80,7 +80,7 @@
   border-color: var(--accent);
   background: var(--accent);
   color: var(--on-accent);
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .bar__clock {

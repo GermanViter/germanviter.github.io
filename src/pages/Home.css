@@ -45,7 +45,7 @@
 .hero__tagline {
   margin-top: clamp(28px, 4vw, 44px);
   font-size: clamp(17px, 2.3vw, 24px);
-  font-weight: 600;
+  font-weight: 500;
   letter-spacing: -0.01em;
 }
 
@@ -100,7 +100,7 @@
 .fetch__logo {
   color: var(--accent);
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.25;
 }
 
@@ -112,7 +112,7 @@
 .fetch__host {
   padding-bottom: 6px;
   border-bottom: 1px dashed var(--line-strong);
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .fetch__user {
@@ -136,7 +136,7 @@
 
 .fetch__row dt {
   color: var(--accent-alt);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .fetch__row dt::after {
@@ -311,12 +311,12 @@
 
 .log__ref-head {
   color: var(--sky);
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .log__ref-branch {
   color: var(--green);
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .log__date {

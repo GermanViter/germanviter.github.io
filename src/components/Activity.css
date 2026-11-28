@@ -92,7 +92,6 @@
 
 .calendar__char {
   color: var(--green);
-  font-weight: 700;
 }
 
 .calendar__legend {
@@ -191,7 +190,7 @@
   margin-top: 12px;
   padding-bottom: 6px;
   border-bottom: 1px dashed var(--line-strong);
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .ghfetch__user {
@@ -215,7 +214,7 @@
 
 .ghfetch__row dt {
   color: var(--accent-alt);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .ghfetch__row dt::after {

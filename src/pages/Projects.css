@@ -86,7 +86,6 @@
   position: absolute;
   left: 0;
   color: var(--green);
-  font-weight: 700;
 }
 
 .pin__foot {
@@ -107,7 +106,7 @@
   margin-left: auto;
   color: var(--accent-alt);
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
   transition: color 0.15s ease-out;
 }
 
@@ -128,7 +127,7 @@
   flex-direction: column;
   height: 100%;
   background: var(--bg-raised);
-  font-size: clamp(10px, 1.15vw, 12.5px);
+  font-size: clamp(10px, 1.15vw, 12px);
   line-height: 1.55;
 }
 
@@ -196,7 +195,7 @@
 .nvim__mode {
   background: var(--blue);
   color: var(--on-accent);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .nvim__file {
@@ -358,7 +357,7 @@
 
 .listing__name {
   color: var(--accent-alt);
-  font-weight: 700;
+  font-weight: 500;
   transition: color 0.15s ease-out;
 }
 

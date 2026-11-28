@@ -58,9 +58,7 @@
 .theme-menu__family {
   padding: 2px 8px 4px;
   color: var(--fg-dim);
-  font-size: 11px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 12px;
 }
 
 .theme-menu__option {
@@ -84,7 +82,6 @@
 
 .theme-menu__option[aria-pressed='true'] {
   color: var(--fg);
-  font-weight: 700;
 }
 
 /* A tiny window in the theme's own colors. */
